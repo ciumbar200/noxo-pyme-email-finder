@@ -1,0 +1,20 @@
+{
+  "name": "noxo-pyme-email-finder",
+  "version": "0.1.0",
+  "description": "Actor de Apify/Crawlee para descubrir y validar emails publicos de pymes espanolas con bajo coste operativo.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "apify": "^3.7.0",
+    "cheerio": "^1.2.0",
+    "crawlee": "^3.16.0",
+    "fast-xml-parser": "^5.5.12"
+  }
+}
+

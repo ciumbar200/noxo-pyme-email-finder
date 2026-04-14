@@ -1,0 +1,139 @@
+{
+  "title": "Noxo PyME Email Finder input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "preset": {
+      "title": "Preset de nicho",
+      "type": "string",
+      "description": "Preset orientado a pymes espanolas que necesitan automatizacion, ahorro de tiempo y enfoque de privacidad.",
+      "default": "noxo-pymes-es",
+      "enum": [
+        "noxo-pymes-es",
+        "none"
+      ],
+      "editor": "select"
+    },
+    "searchQueries": {
+      "title": "Consultas de busqueda",
+      "type": "array",
+      "description": "Consultas manuales para descubrir empresas. Si lo dejas vacio, el actor las genera desde sectores y localidades.",
+      "editor": "stringList",
+      "default": []
+    },
+    "sectors": {
+      "title": "Sectores objetivo",
+      "type": "array",
+      "description": "Sectores del nicho. Sirven para generar queries y para puntuar el encaje del lead.",
+      "editor": "stringList",
+      "default": [
+        "despachos y asesorias",
+        "clinicas y centros de salud",
+        "servicios profesionales"
+      ]
+    },
+    "locations": {
+      "title": "Localidades o provincias",
+      "type": "array",
+      "description": "Localidades a combinar con el sector. Mantener la lista corta baja mucho el coste.",
+      "editor": "stringList",
+      "default": [
+        "Madrid",
+        "Valencia",
+        "Murcia"
+      ]
+    },
+    "startUrls": {
+      "title": "URLs iniciales",
+      "type": "array",
+      "description": "Si ya tienes webs concretas, el actor las prioriza y evita discovery extra.",
+      "editor": "stringList",
+      "default": []
+    },
+    "companyDomains": {
+      "title": "Dominios de empresa",
+      "type": "array",
+      "description": "Lista de dominios o hostnames para enriquecimiento directo.",
+      "editor": "stringList",
+      "default": []
+    },
+    "searchRegion": {
+      "title": "Region de busqueda",
+      "type": "string",
+      "description": "Region preferida para discovery HTML. Para Espana usa es-es.",
+      "default": "es-es"
+    },
+    "maxSearchQueries": {
+      "title": "Maximo de queries",
+      "type": "integer",
+      "description": "Cuantas queries lanzar como mucho. Mantenerlo bajo ahorra tiempo y coste.",
+      "default": 9,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "maxResultsPerQuery": {
+      "title": "Resultados por query",
+      "type": "integer",
+      "description": "Cuantos resultados leer por query en discovery.",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "maxDomains": {
+      "title": "Maximo de dominios",
+      "type": "integer",
+      "description": "Limite duro de dominios a visitar.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "maxPagesPerDomain": {
+      "title": "Paginas por dominio",
+      "type": "integer",
+      "description": "Cuantas paginas visitar por dominio. El modo barato suele funcionar bien con 3-4.",
+      "default": 4,
+      "minimum": 1,
+      "maximum": 15
+    },
+    "maxEmailsPerDomain": {
+      "title": "Emails por dominio",
+      "type": "integer",
+      "description": "Numero maximo de emails guardados por empresa.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "maxConcurrency": {
+      "title": "Concurrencia maxima",
+      "type": "integer",
+      "description": "Concurrencia del crawler. Subirla acelera, pero no siempre compensa.",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "includeGenericFreeMail": {
+      "title": "Incluir emails de Gmail y similares",
+      "type": "boolean",
+      "description": "Por defecto se filtran para quedarse con correos corporativos publicos.",
+      "default": false
+    },
+    "preferRoleEmails": {
+      "title": "Priorizar cuentas de rol",
+      "type": "boolean",
+      "description": "Da prioridad a info@, hola@, comercial@, ventas@, recepcion@, etc.",
+      "default": true
+    },
+    "validateMx": {
+      "title": "Validar MX",
+      "type": "boolean",
+      "description": "Comprueba que el dominio del email tenga servidores MX.",
+      "default": true
+    },
+    "useSitemaps": {
+      "title": "Usar sitemap cuando falten pistas",
+      "type": "boolean",
+      "description": "Solo se consulta si la home no da links claros y no se encontro email.",
+      "default": true
+    }
+  }
+}

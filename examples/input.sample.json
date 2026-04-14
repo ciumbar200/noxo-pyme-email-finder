@@ -1,0 +1,23 @@
+{
+  "preset": "noxo-pymes-es",
+  "sectors": [
+    "despachos y asesorias",
+    "clinicas y centros de salud",
+    "servicios profesionales"
+  ],
+  "locations": [
+    "Madrid",
+    "Valencia",
+    "Murcia"
+  ],
+  "maxDomains": 18,
+  "maxPagesPerDomain": 4,
+  "maxEmailsPerDomain": 2,
+  "maxSearchQueries": 6,
+  "maxResultsPerQuery": 8,
+  "preferRoleEmails": true,
+  "validateMx": true,
+  "includeGenericFreeMail": false,
+  "useSitemaps": true
+}
+

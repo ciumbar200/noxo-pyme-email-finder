@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "noxo-pyme-email-finder",
+  "title": "Noxo PyME Email Finder",
+  "description": "Descubre webs de pymes espanolas por sector/localidad, extrae emails publicos y valida MX con un crawl corto por dominio.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "./Dockerfile",
+  "input": "./.actor/input_schema.json"
+}
+
